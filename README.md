@@ -4,10 +4,10 @@
 
 | | |
 |---|---|
-| **Name** | _Your name and surname_ |
-| **Student number** | _Your student number_ |
-| **App link** | _https://YOUR-APP-NAME.streamlit.app_ |
-| **Repository** | _https://github.com/YOUR-USERNAME/pds-streamlit-STUDENTNUMBER_ |
+| **Name** | Şeref Efe Turan |
+| **Student number** | 0515240057 |
+| **App link** | https://turkish-music-emotion.streamlit.app |
+| **Repository** | _https://github.com/sefeturan/pds-streamlit-0515240057|
 
 ## Project
 
